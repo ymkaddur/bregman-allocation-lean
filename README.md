@@ -35,6 +35,9 @@ Every theorem is checked by the Lean kernel, with no `sorry`, and uses only the 
 | | at most `∏_i d_i` feasible allocations (degree product) | [L-known] | — |
 | | **Brégman transfer**: any permanent bound, in particular `per^(n!) ≤ ∏ (d_i!)^(n!/d_i)`, bounds the number of allocations | [L] | the Brégman inequality is an explicit hypothesis here; it is proved in Lean in `open-goat/pequalnp-proofs`, lemma `L-lib-460` |
 | | the complete `2 × 2` relation attains Brégman's value (2 allocations) | [L-known] | tightness instance |
+| `MonotoneFrequency` | in a monotone (up-closed) family of sufficient selections, `#{S ∋ p} = #{S ∌ p} + #swing(p)`, where `swing(p)` counts the selections for which `p` is pivotal (`card_mem_eq`) | [L] | any finite family; the identity is the counting form of "influence equals the first Fourier coefficient" for monotone Boolean functions |
+| | every producer lies in at least half of the members, and a never-pivotal producer in exactly half (`abundant`, `half_of_never_pivotal`), so Frankl-type frequency does not separate useful from useless producers | [L] | monotone families |
+| | **refuted** under a budget: three producers, every non-empty selection sufficient, budget one; each producer is in one of the three affordable selections and the affordable family is not union-closed (`budget_breaks_frequency`) | refuted | decided instance |
 
 Related machine-checked work, not duplicated here: `open-goat/pequalnp-proofs` proves the permanent
 form of the zero-rectangle criterion (`L-lib-457`) and Brégman's bound for `0/1` matrices
