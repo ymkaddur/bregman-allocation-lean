@@ -1,0 +1,44 @@
+{
+  "weights": [
+    2,
+    3,
+    5
+  ],
+  "contracts": 16384,
+  "largest_loss": 5,
+  "witness": {
+    "requests": [
+      0,
+      3,
+      4,
+      7
+    ],
+    "resident_mask": 4,
+    "stale_cost": 10,
+    "optimal_cost": 5,
+    "old_pairs": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "new_pairs": [
+      [
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kernel": {
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "source_sha256": "977b4f88f2a268784a9ba047a516c04080e1426b2764a928cc7d4c0dd45768e1",
+    "axioms": {
+      "tile_balance": [
+        "propext"
+      ],
+      "schedule_balance": [
+        "propext",
+        "Quot.sound"
+      ],
+      "matching_order": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "waiting_price": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "resident_credit": [],
+      "disjoint_credit": [],
+      "two_demands_one_read": [],
+      "strict_switch": []
+    }
+  },
+  "root_module": "AllocationCertificates",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "all_repository_modules_audited": true
+}

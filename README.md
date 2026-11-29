@@ -58,6 +58,10 @@ scripts/audit.sh     # #print axioms for every theorem; fails on sorry, warnings
 Pinned toolchain: `leanprover/lean4:v4.33.1`, Mathlib `v4.33.1`
 (commit `0df444a360eaa60ab8c11dca51a86af692955474`).
 
+## Pairing after residency
+
+For ready requests served singly or in pairs, subtracting a fixed resident set changes the weight of each shared acquisition. The module proves the cost identity and a strict reversal of the preferred pairing. The derivation, example, independent enumerator and scope are in [Residual pairs](RESIDUAL-PAIRS.md).
+
 ## License
 
 MIT
