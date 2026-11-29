@@ -1,0 +1,40 @@
+{
+  "module": "AllocationCertificates.RollbackCredits",
+  "root": "AllocationCertificates",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "axioms": {
+    "balance": [
+      "Quot.sound",
+      "propext"
+    ],
+    "beneficial_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "equal_target_order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "fixed_fallback": [
+      "propext"
+    ],
+    "price_of_full_rollback": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "pooled_balance": [
+      "Quot.sound",
+      "propext"
+    ],
+    "less_likely_can_win": [],
+    "residency_reverses_choice": [],
+    "truncate_append": [
+      "propext"
+    ]
+  },
+  "source_sha256": "4faa018a4398ff153f5a387d65c1e9ba28acec0b19d3fd21fd396bc1e875c33c"
+}

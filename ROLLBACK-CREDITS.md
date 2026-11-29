@@ -1,0 +1,7 @@
+# Exact prices for speculative verification
+
+Suppose a candidate is verified jointly with the current demand. Count the accepted and rejected histories by strata on which acquisition costs are fixed. Serial evaluation pays for the current demand plus the realized tail. Joint evaluation pays for one verification and a proposal, plus the incremental replay on rejected histories. Subtracting gives the credit in `AllocationCertificates.RollbackCredits`. The last term gives credit for data acquired on the speculative path that remain useful during replay.
+
+The identity is exact for the stated accounting. For heterogeneous costs, sum the individual strata. An acceptance frequency alone does not determine the best proposal. With three units of weights 2, 5 and 2, let the current demand request the first two. Let the frequent candidate (three histories in four) request the first and third units, and the other candidate the second. In cold storage their total costs are 41 and 40 against a serial cost of 45. Making the second unit resident changes the respective totals to 16 and 20 against 20. This example assumes additive indivisible units and the stated replay rule. It proves neither wall-clock speed nor a bound for arbitrary learned routes.
+
+The last theorem checks that truncating an appended tentative history to the previous length restores the original sequence. It applies to append-only state. Other state or side effects must be restored by their own mechanisms.
